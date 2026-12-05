@@ -4,12 +4,13 @@
 Writes one line to /output/entry.txt: the day the world ends,
 with a short funny reason. The day and the reason fit each
 other — the world ends the day the last person who knows how
-the office printer works finally retires.
+the office printer works finally retires. Tuesday, March 2,
+2027 really is a Tuesday.
 """
 
 import os
 
-TEXT = "The world ends Tuesday, March 3, 2027, when the last person who knows how the office printer works finally retires."
+TEXT = "The world ends Tuesday, March 2, 2027, when the last person who knows how the office printer works finally retires."
 MAX_CHARS = 200  # the gate allows 1 to 200 characters
 
 
